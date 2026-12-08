@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+# Generated weather data
+data/*.csv
+
+# Logs
+logs/*.log
+
+# IDE files
+.vscode/
